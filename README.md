@@ -2,7 +2,7 @@
 
 A skill for facilitators and teams. Claude reads each person's own check-in into a reading on a logarithmic power scale of consciousness, from 20 to 1000. At 200, courage, the scale turns from force to power. Claude then merges everyone into one shared field, simulates the team's timelines toward a date they name, and draws the result as a picture.
 
-![The merged field of the sample team: a 3D power map, the scale, the headline figures and the timeline cone](docs/sample-field.png)
+![The merged field of the sample team: a 3D power map, the scale, the headline figures and the timeline cone](docs/sample-field.svg)
 
 ## What it does
 

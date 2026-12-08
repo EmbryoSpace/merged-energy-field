@@ -3,6 +3,7 @@
   "displayName": "Merged energy field",
   "version": "1.0.0",
   "description": "Map a team's merged energy field from each person's own check-in, simulate the team's timelines toward a named date, and draw it all as a 3D picture.",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Embryo Space Inc."
   },
