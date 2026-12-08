@@ -1,0 +1,57 @@
+{
+  "about": "The merged energy page's sample team (Harbor project team). Times are relative to now, as on the page: events in daysAgo, remarks in hoursAgo, the named date four months ahead.",
+  "circle": {
+    "name": "Harbor project team",
+    "event": "Prototype launch",
+    "monthsAhead": 4,
+    "world": "prob",
+    "intent": 400,
+    "prac": ["tap", "truth", "avoid"],
+    "seed": 11
+  },
+  "people": [
+    {
+      "id": "p1", "name": "Asha",
+      "ch": {"m": 7, "e": 6, "p": 5, "pr": 6, "chi": 6},
+      "ex": {"t": 2, "w": 2, "a": 1, "d": 2},
+      "emo": {"hope": 6, "curious": 5, "worry": 3},
+      "ev": [{"id": "ev_move", "daysAgo": 21}]
+    },
+    {
+      "id": "p2", "name": "Ben",
+      "ch": {"m": 5, "e": 4, "p": 3, "pr": 4, "chi": 3},
+      "ex": {"t": -1, "w": 0, "a": 1, "d": 1},
+      "emo": {"overwhelm": 7, "frustration": 5, "doubt": 4},
+      "ev": [{"id": "ev_resp", "daysAgo": 4}, {"id": "ev_sleep", "daysAgo": 1}]
+    },
+    {
+      "id": "p3", "name": "Carmen",
+      "ch": {"m": 5, "e": 3, "p": 5, "pr": 4, "chi": 4},
+      "ex": {"t": 0, "w": 1, "a": 1, "d": 2},
+      "emo": {"grief": 7, "sadness": 5, "gratitude": 4},
+      "ev": [{"id": "ev_friend", "daysAgo": 10}]
+    },
+    {
+      "id": "p4", "name": "Dev",
+      "ch": {"m": 8, "e": 7, "p": 7, "pr": 8, "chi": 7},
+      "ex": {"t": 3, "w": 3, "a": 3, "d": 3},
+      "emo": {"enthus": 7, "confident": 6, "gratitude": 5},
+      "ev": [{"id": "ev_achieve", "daysAgo": 1}, {"id": "ev_vacation", "daysAgo": 21}]
+    },
+    {
+      "id": "p5", "name": "Eli",
+      "ch": {"m": 6, "e": 4, "p": 6, "pr": 5, "chi": 4},
+      "ex": {"t": -2, "w": -2, "a": 0, "d": 0},
+      "emo": {"anger": 5, "fear": 4, "pride": 3},
+      "ev": [{"id": "ev_boss", "daysAgo": 4}, {"id": "ev_fin", "daysAgo": 10}]
+    }
+  ],
+  "remarks": [
+    {"id": "m1", "who": "p5", "hoursAgo": 26, "text": "Honestly, the launch is going to slip no matter what we do.", "emo": ["frustration", "doubt"], "ev": [], "time": "fixed", "k": 6},
+    {"id": "m2", "who": "p4", "hoursAgo": 25, "text": "We closed the supplier deal yesterday, so if we split the test campaign we could still make the date.", "emo": ["enthus", "hope"], "ev": ["ev_achieve"], "time": "open", "k": 7},
+    {"id": "m3", "who": "p3", "hoursAgo": 24, "text": "I’m a bit scattered this week. My friend’s memorial was on Saturday.", "emo": ["worry", "grief"], "ev": ["ev_friend"], "time": "none", "k": 6},
+    {"id": "m4", "who": "p2", "hoursAgo": 5, "text": "There’s too much on my plate since the reorg, and I’m not sleeping well.", "emo": ["overwhelm"], "ev": ["ev_resp", "ev_sleep"], "time": "none", "k": 7},
+    {"id": "m5", "who": "p5", "hoursAgo": 4, "text": "The market’s headed for a crash next year anyway.", "emo": ["fear"], "ev": [], "time": "fixed", "k": 6},
+    {"id": "m6", "who": "p1", "hoursAgo": 3, "text": "Let’s try a short tapping round before we plan the next sprint.", "emo": ["calm", "hope"], "ev": [], "time": "open", "k": 5}
+  ]
+}
